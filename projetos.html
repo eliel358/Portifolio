@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Eliel Henrique</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="./data.js"></script>
+    <script defer src="./projetos.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo" id="nav-logo"></a>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="projetos.html" class="nav-active">Projetos</a>
+                <a href="index.html#youtube">YouTube</a>
+                <a href="index.html#experiencia">Experiência</a>
+                <a href="index.html#formacao">Formação</a>
+                <a href="index.html#contato">Contato</a>
+                <button class="theme-btn" id="theme-toggle">TEMA</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero projects-hero">
+            <a href="index.html" class="back-link">← Voltar para o início</a>
+            <h1>Projetos</h1>
+            <p class="subtitle">Clique em qualquer projeto para ver fotos, explicação completa e aprendizados.</p>
+        </section>
+
+        <section id="projetos">
+            <div class="grid" id="projects-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container" id="footer-text"></div>
+    </footer>
+
+    <!-- Janela Modal de Detalhes do Projeto -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true">
+        <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-header">
+                <span class="modal-tab-title" id="modal-tab-label">PROJETO // DETALHES</span>
+                <button class="modal-close" id="modal-close-btn">FECHAR [ESC]</button>
+            </div>
+            <div class="modal-body" id="modal-content"></div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliel Henrique | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="./data.js"></script>
+    <script defer src="./script.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo" id="nav-logo"></a>
+            <nav>
+                <a href="projetos.html">Projetos</a>
+                <a href="#youtube">YouTube</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#formacao">Formação</a>
+                <a href="#habilidades">Competências</a>
+                <a href="#contato">Contato</a>
+                <button class="theme-btn" id="theme-toggle">TEMA</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1 id="hero-name"></h1>
+            <p class="subtitle" id="hero-bio"></p>
+            <div class="hero-links" id="hero-actions"></div>
+        </section>
+
+        <section id="projetos">
+            <div class="section-header-row">
+                <h2 class="section-title">Projetos em Destaque</h2>
+                <a href="projetos.html" class="card-link">Ver todos os projetos →</a>
+            </div>
+            <div class="grid" id="projects-container"></div>
+        </section>
+
+        <section id="youtube">
+            <div class="section-header-row">
+                <h2 class="section-title" id="youtube-title">Canal no YouTube</h2>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="card-link" id="youtube-channel-link">Acessar Canal no YouTube ↗</a>
+            </div>
+            <p class="section-intro" id="youtube-desc"></p>
+            <div class="grid" id="youtube-videos-container"></div>
+        </section>
+
+        <section id="experiencia">
+            <h2 class="section-title">Experiência Profissional</h2>
+            <div class="item-list" id="experience-container"></div>
+        </section>
+
+        <section id="formacao">
+            <h2 class="section-title">Formação Acadêmica</h2>
+            <div class="item-list" id="education-container"></div>
+        </section>
+
+        <section id="habilidades">
+            <h2 class="section-title">Competências</h2>
+            <div class="skills-grid" id="skills-container"></div>
+        </section>
+
+        <section id="contato">
+            <h2 class="section-title">Contato</h2>
+            <div class="contact-box" id="contact-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container" id="footer-text"></div>
+    </footer>
+
+    <!-- Janela Modal de Detalhes do Projeto -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true">
+        <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-header">
+                <span class="modal-tab-title" id="modal-tab-label">PROJETO // DETALHES</span>
+                <button class="modal-close" id="modal-close-btn">FECHAR [ESC]</button>
+            </div>
+            <div class="modal-body" id="modal-content">
+                <!-- Conteúdo injetado via JS -->
+            </div>
+        </div>
+    </div>
+</body>
+</html>
